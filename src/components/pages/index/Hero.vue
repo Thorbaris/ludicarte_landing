@@ -48,6 +48,7 @@
 import Stage from '@/components/ui/Stage.vue';
 
 const facts = [
+  { icon: '📅', text: 'Lunes a viernes' },
   { icon: '☀️', text: 'Mañana 08:00 a 13:00' },
   { icon: '🌤️', text: 'Tarde 14:00 a 19:00' },
   { icon: '📍', text: 'Padre Las Casas' },

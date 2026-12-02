@@ -17,7 +17,7 @@
           </li>
           <li class="contact-item">
             <span class="contact-item__icon bg-brand-orange-pastel" aria-hidden="true">🕗</span>
-            <span>Mañana 08:00 a 13:00<br />Tarde 14:00 a 19:00</span>
+            <span><strong>Lunes a viernes</strong><br />Mañana 08:00 a 13:00<br />Tarde 14:00 a 19:00</span>
           </li>
         </ul>
       </div>
