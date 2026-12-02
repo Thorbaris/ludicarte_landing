@@ -2,26 +2,25 @@
 import Main from '../layouts/main.astro';
 
 import PageHeader from '@/components/ui/PageHeader.vue';
-import Programs from '@/components/pages/index/Programs.vue';
-import Features from '@/components/pages/index/Features.vue';
-import Pronto from '@/components/ui/Pronto.vue';
+import Activities from '@/components/pages/actividades/Activities.vue';
 ---
 
 <Main
   title="Actividades — Ludicarte"
-  description="Descubre las actividades de Ludicarte: talleres artísticos, lúdicos y educativos diseñados para estimular las habilidades creativas, motoras y sociales de los niños."
-  keywords="actividades infantiles, talleres para niños, manualidades, arte, juego educativo, ludicarte"
+  description="En Casa LudicArte jugamos, creamos y aprendemos: lectura y lenguaje, juegos de aprendizaje, arte y creatividad, naturaleza, recreación y acompañamiento escolar para niños y niñas."
+  keywords="actividades infantiles, talleres para niños, manualidades, arte, juego educativo, acompañamiento escolar, ludicarte"
 >
-  <PageHeader title="Actividades" scene="actividades">
+  <PageHeader title="Jugamos, creamos y aprendemos" scene="actividades">
     <p>
-      Ofrecemos una variedad de actividades diseñadas para estimular habilidades
-      artísticas, motoras y sociales.
+      En Casa LudicArte creemos que cada experiencia es una oportunidad para aprender,
+      descubrir y desarrollar nuevas habilidades.
+    </p>
+    <p class="mt-4">
+      Por eso, ofrecemos una variedad de actividades educativas, recreativas y creativas,
+      pensadas para favorecer el desarrollo integral de niños y niñas, en un ambiente
+      acogedor, seguro y lleno de experiencias significativas.
     </p>
   </PageHeader>
 
-  <Pronto/>
-
-  <!-- <Programs /> -->
-
-  <!-- <Features /> -->
+  <Activities />
 </Main>
