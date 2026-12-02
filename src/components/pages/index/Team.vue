@@ -28,9 +28,9 @@
 
 <script setup>
 const team = [
-  { name: 'Juanita Jaramillo', role: 'Sostenedora', photo: '/juani.jpg', color: 'pink' },
-  { name: 'Fernanda Garrido', role: 'Directora', photo: '/Fernanda.jpg', color: 'blue' },
-  { name: 'Alexa Parra', role: 'Monitora', photo: '/alexa.jpg', color: 'green' },
+  { name: 'Juanita Jaramillo', role: 'Fundadora y Administradora de Casa Ludicarte', photo: '/juani.jpg', color: 'pink' },
+  { name: 'Fernanda Garrido', role: 'Psicopedagoga y encargada del acompañamiento infantil', photo: '/Fernanda.jpg', color: 'blue' },
+  { name: 'Alexa Parra', role: 'Colaboradora y apoyo en actividades recreativas y acompañamiento infantil', photo: '/alexa.jpg', color: 'green' },
 ];
 </script>
 
@@ -48,9 +48,11 @@ const team = [
 .member__role {
   display: inline-block;
   margin-top: 0.6rem;
-  padding: 0.25rem 0.9rem;
-  border-radius: 999px;
+  padding: 0.4rem 1rem;
+  border-radius: 1rem;
   font-weight: 700;
+  line-height: 1.35;
+  text-wrap: balance;
   background: var(--tint);
 }
 </style>
