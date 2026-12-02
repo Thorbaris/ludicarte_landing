@@ -6,25 +6,26 @@ import PageHeader from '@/components/ui/PageHeader.vue';
 const jornadas = [
   { nombre: 'Jornada de mañana', horario: '08:00 a 13:00', detalle: 'Lunes a viernes', icono: '☀️', color: 'orange' },
   { nombre: 'Jornada de tarde', horario: '14:00 a 19:00', detalle: 'Lunes a viernes', icono: '🌤️', color: 'blue' },
+  { nombre: 'Jornada completa', horario: '08:00 a 19:00', detalle: 'Lunes a viernes', icono: '🌈', color: 'pink' },
   { nombre: 'Edades', horario: '3 a 10 años', detalle: 'Niños y niñas', icono: '🧒', color: 'green' },
 ];
 ---
 
 <Main
   title="Horarios y edades — Ludicarte"
-  description="Consulta los horarios de lunes a viernes, mañana (08:00 a 13:00) y tarde (14:00 a 19:00) de Ludicarte AfterSchool, así como las edades recomendadas para cada actividad (3 a 10 años)."
+  description="Consulta los horarios de lunes a viernes, mañana (08:00 a 13:00), tarde (14:00 a 19:00) y jornada completa (08:00 a 19:00) de Ludicarte AfterSchool, así como las edades recomendadas para cada actividad (3 a 10 años)."
   keywords="horarios after school, edades recomendadas, actividades para niños, ludicarte horarios"
 >
   <PageHeader title="Horarios y edades" scene="horarios">
     <p>
       Aquí tienes una guía general de las actividades, sus edades recomendadas y horarios.
-      Funcionamos de <strong class="text-ink">lunes a viernes</strong>, en jornada de mañana y de tarde.
+      Funcionamos de <strong class="text-ink">lunes a viernes</strong>, en jornada de mañana, de tarde o completa.
       <strong class="text-ink">¡Recibimos niños de 3 a 10 años con ganas de pasarlo bien y aprender!</strong>
     </p>
   </PageHeader>
 
   <section class="mx-auto max-w-5xl px-4 pb-14 pt-6 sm:px-6 lg:px-8">
-    <ul class="grid gap-x-6 gap-y-8 sm:grid-cols-3">
+    <ul class="grid gap-x-6 gap-y-8 sm:grid-cols-2">
       {jornadas.map((jornada) => (
         <li
           data-solid
