@@ -4,7 +4,7 @@
       <div class="text-center lg:text-left">
         <p class="chip">
           <span aria-hidden="true">🌈</span>
-          After school · niños y niñas de 4 a 10 años
+          After school · niños y niñas de 3 a 10 años
         </p>
         <h1 class="mt-5 font-display text-5xl font-semibold leading-[1.02] tracking-tight sm:text-6xl xl:text-7xl">
           <span class="text-brand-green-ink">Educación</span>
