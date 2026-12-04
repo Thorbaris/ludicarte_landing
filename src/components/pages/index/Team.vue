@@ -30,7 +30,7 @@
 const team = [
   { name: 'Juanita Jaramillo', role: 'Fundadora y Administradora de Casa Ludicarte', photo: '/juani2.jpg', color: 'pink' },
   { name: 'Fernanda Garrido', role: 'Psicopedagoga y encargada del acompañamiento infantil', photo: '/fernanda.jpg', color: 'blue' },
-  { name: 'Alexa Parra', role: 'Colaboradora y apoyo en actividades recreativas y acompañamiento infantil', photo: '/alexa.jpg', color: 'green' },
+  { name: 'Alexa Parra', role: 'Colaboradora y apoyo en actividades recreativas y acompañamiento infantil', photo: '/alexa2.jpg', color: 'green' },
 ];
 </script>
 
